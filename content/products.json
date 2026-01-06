@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "ttrh-mug",
+    "title": "TTRH Ceramic Mug",
+    "price": 18,
+    "desc": "11oz ceramic mug with the TTRH crest.",
+    "image": "/uploads/LOGO.jpeg"
+  },
+  {
+    "slug": "ttrh-shirt",
+    "title": "TTRH Unisex Tee",
+    "price": 28,
+    "desc": "Soft cotton tee with front crest and cosmic back print.",
+    "image": "/logo.svg"
+  }
+]

@@ -1,0 +1,14 @@
+
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TTRH//Events//EN
+BEGIN:VEVENT
+UID:ttrh-sample-1@example.com
+DTSTAMP:20250101T120000Z
+DTSTART:20250107T020000Z
+DTEND:20250107T033000Z
+SUMMARY:TTRH Live — Weekly Show
+DESCRIPTION:Join us for the live show at transcendingtherabbithole.com/live
+LOCATION:https://transcendingtherabbithole.com/live
+END:VEVENT
+END:VCALENDAR
